@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "ams_mobile",
+    "slug": "ams-mobile",
+    "scheme": "amsmobile",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "bundleIdentifier": "com.tuempresa.amsmobile",
+      "infoPlist": {
+        "NSPhotoLibraryAddUsageDescription": "Necesitamos guardar imágenes en tu galería."
+      }
+    },
+    "android": {
+      "package": "com.tuempresa.amsmobile"
+    }
+  }
+}
